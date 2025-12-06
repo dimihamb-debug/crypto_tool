@@ -1,0 +1,40 @@
+name: crypto_tool
+description: A secure crypto tool application.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.1.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # --- ΒΑΣΙΚΑ ΠΑΚΕΤΑ ---
+
+  # 1. Για τα εικονίδια του iOS στυλ (default)
+  cupertino_icons: ^1.0.2
+
+  # 2. Για την Κρυπτογράφηση (AES) - crypto_service.dart
+  encrypt: ^5.0.3
+
+  # 3. Για ΑΣΦΑΛΗ αποθήκευση κωδικών (Keystore/Keychain) - main.dart
+  flutter_secure_storage: ^9.0.0
+
+  # 4. Για απλή αποθήκευση ρυθμίσεων (αν χρειαστεί στο μέλλον)
+  shared_preferences: ^2.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  
+  # Linter για καθαρό κώδικα
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Εδώ δηλώνεις τα assets (εικόνες) αν βάλεις custom εικόνες μέσα στην εφαρμογή
+  # assets:
+  #   - assets/images/
